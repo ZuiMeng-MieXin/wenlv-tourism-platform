@@ -1,6 +1,6 @@
 # Wenlv Tourism Platform
 
-> An AI-powered full-stack tourism platform for scenic-area discovery, itinerary planning, and hotel recommendations. Built with **Vue 3** and **Spring Boot 3**, it ships with **14,910 real scenic areas** (5A / 4A / 3A across 392 cities) and **12,750 hotels** (432 cities, all linking directly to Ctrip detail pages), and supports both local-script and Docker deployment.
+> An AI-powered full-stack tourism platform focused on **China's scenic areas**, covering scenic-area discovery, itinerary planning, and hotel recommendations. Built with **Vue 3** and **Spring Boot 3**, it ships with **14,910 real scenic areas in China** (5A / 4A / 3A across 392 cities) and **12,750 hotels across China** (432 cities, all linking directly to Ctrip detail pages), and supports both local-script and Docker deployment.
 
 [![Vue](https://img.shields.io/badge/Vue-3.5-42b883?logo=vue.js&logoColor=white)](#tech-stack)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.6-6DB33F?logo=springboot&logoColor=white)](#tech-stack)
@@ -139,10 +139,10 @@ When no LLM key is configured, AI endpoints return a graceful fallback message i
 | User information | `wenlv_user_info` | 4 (users, roles, user-role relations, login logs) |
 | Tourism data | `wenlv_tourism` | 25 (attractions, hotels, hotel reviews and price calendar, crowd data, trips, reminders, expenses, attraction reviews and visits, AI sessions and messages, etc.) |
 
-Data scale (as of the 2026-12 dataset snapshot):
+Data scale (as of the 2026-12 dataset snapshot, covering scenic areas and hotels in China):
 
-- **14,910 scenic areas** across 392 cities: 384 × 5A, 5,091 × 4A, 9,435 × 3A.
-- **12,750 hotels** across 432 cities, all with direct Ctrip detail-page links.
+- **14,910 scenic areas in China** across 392 cities: 384 × 5A, 5,091 × 4A, 9,435 × 3A.
+- **12,750 hotels across China** (432 cities), all with direct Ctrip detail-page links.
 
 All SQL scripts are idempotent and are executed in filename order. The initial seed contains 24 scenic areas; the full dataset is loaded by the import scripts under `sql/`.
 
