@@ -62,8 +62,6 @@ ict/
 docs/
 REDEPLOY.md
 
-# Local Chinese-named launcher (English launcher: deploy-local.cmd)
-一键本地部署.cmd
 
 # Local deployment test artifacts
 .auto-deploy/
