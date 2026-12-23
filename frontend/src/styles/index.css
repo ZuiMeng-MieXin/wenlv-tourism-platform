@@ -1,0 +1,94 @@
+:root {
+  /* 默认主题兜底值（完整主题变量见 themes.css） */
+  --wenlv-primary: #0e9f8a;
+  --wenlv-bg: #f3f8f6;
+  --wenlv-card-bg: #ffffff;
+  --wenlv-border: #dfe9e5;
+  --wenlv-border-weak: #ecf2ef;
+  --wenlv-text: #1f2d29;
+  --wenlv-muted: #667770;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--wenlv-bg);
+  color: var(--wenlv-text);
+  font-family: var(--wenlv-font-family, 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.26s ease, color 0.26s ease;
+}
+
+a {
+  color: var(--wenlv-primary);
+  text-decoration: none;
+}
+
+.page-card {
+  background: var(--wenlv-card-bg);
+  color: var(--wenlv-text);
+  border: 1px solid var(--wenlv-border-weak);
+  border-radius: var(--wenlv-radius, 10px);
+  padding: 24px;
+  transition: background-color 0.26s ease, border-color 0.26s ease, color 0.26s ease;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--wenlv-text);
+}
+
+.page-subtitle {
+  margin: 4px 0 0;
+  color: var(--wenlv-muted);
+  font-size: 12px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.muted {
+  color: var(--wenlv-muted);
+  font-size: 12px;
+}
+
+/* 主题化滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--wenlv-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--wenlv-muted);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

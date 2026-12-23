@@ -1,0 +1,69 @@
+# Dependencies and build output
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+__pycache__/
+*.pyc
+
+# Local configuration and secrets (never commit)
+.env
+.env.*
+scripts/.env.local
+scripts/.env.cloud.local
+!scripts/.env.local.example
+!scripts/.env.cloud.example
+
+# Logs and runtime data
+logs/
+backend/logs/
+*.log
+.data/
+uploads/
+scripts/.hotel-verify.txt
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local tools and shortcuts (not shared)
+.tools/
+*.lnk
+*.url
+
+# Local configuration with secrets (never commit)
+backend/src/main/resources/application-local.yml
+backend/config/
+
+# Docker deployment password file
+docker/.env
+
+# Detached backend launcher generated at runtime (contains secrets)
+backend/.start-detached.cmd
+
+# Local AI assistant working directories
+.workbuddy/
+.codeartsdoer/
+.arts/
+.security/
+
+# Presentation, contest, and answer-defense materials (not part of the open-source project)
+*.pptx
+ppt_assets/
+ict/
+.ppt-tools/
+
+# Internal design documents and private deployment notes
+docs/
+REDEPLOY.md
+
+# Local Chinese-named launcher (English launcher: deploy-local.cmd)
+一键本地部署.cmd
+
+# Local deployment test artifacts
+.auto-deploy/
